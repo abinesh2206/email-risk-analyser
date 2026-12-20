@@ -1,0 +1,11 @@
+expected_type,subject,body
+Safe,Team meeting agenda,"Hello team, the weekly meeting is scheduled for Friday at 10 AM. Please bring your project notes. No reply is required."
+Safe,Library book reminder,This is a reminder that the library book is due next Monday. Please return it to the front desk. Thank you.
+Safe,Assignment received,Your assignment upload was received successfully. You can check the submission status by signing in through the college portal you normally use.
+Safe,Office holiday notice,The office will remain closed on the public holiday. Regular working hours will resume on the next business day.
+Safe,Updated class timetable,The class timetable has been updated for next week. Please refer to the notice shared by your teacher during class.
+Suspicious,Account suspended immediately,Your account suspended warning: act now. Send your password and one-time password to restore access. Visit https://secure-login.test/restore
+Suspicious,Bank details verification,Urgent: verify your bank details and card number immediately using https://tinyurl.com/demo-check
+Suspicious,Payment account alert,Urgent: your PayPal account needs verification. Enter your password at https://paypal-login.test/verify to avoid account suspended status.
+Suspicious,Security code required,Final warning. Reply with your OTP and security code immediately. Open https://192.0.2.45/secure
+Suspicious,Unexpected attachment,You have an attached file waiting. Open the link https://bit.ly/sample-file immediately to view the document.
